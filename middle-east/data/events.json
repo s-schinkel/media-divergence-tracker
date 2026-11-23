@@ -912,5 +912,173 @@
     "target_type": null,
     "description": "Trump tells Fox News it is 'getting to be decision time' on whether to 'make a deal' with Iran or 'finish it off,' while confirming the US has a blockade on the Strait of Hormuz.",
     "source": "CNBC 2026-10-26; Fox News 2026-10-26"
+  },
+  {
+    "date": "2026-11-02",
+    "type": "diplomatic",
+    "actor": "Iran",
+    "target_type": null,
+    "description": "President Pezeshkian announces Supreme Leader Mojtaba Khamenei has authorized the government to negotiate with the US on ending the war.",
+    "source": "IranWire (Nov 2)"
+  },
+  {
+    "date": "2026-11-02",
+    "type": "diplomatic",
+    "actor": "Saudi Arabia",
+    "target_type": null,
+    "description": "MBS sends written message to Xi Jinping via NSA Al-Aiban as China hosts Saudi and Iranian envoys in Beijing.",
+    "source": "House of Saud (Nov 14)"
+  },
+  {
+    "date": "2026-11-04",
+    "type": "statement",
+    "actor": "Iran",
+    "target_type": null,
+    "description": "Supreme Leader Mojtaba Khamenei declares US midterm results will not alter Iran's defensive strategy; calls US the 'Great Satan.'",
+    "source": "Tribune India / Times of Israel (Nov 4)"
+  },
+  {
+    "date": "2026-11-05",
+    "type": "policy",
+    "actor": "USA",
+    "target_type": null,
+    "description": "Trump meets national security team for first post-midterm Iran briefing; says decision on resuming all-out war coming 'soon.'",
+    "source": "Axios (Nov 5)"
+  },
+  {
+    "date": "2026-11-06",
+    "type": "diplomatic",
+    "actor": "USA",
+    "target_type": null,
+    "description": "Bloomberg reports US and Iran edging closer to deal as Tehran shows willingness to discuss nuclear program issues for first time since June ceasefire collapse.",
+    "source": "Bloomberg (Nov 6)"
+  },
+  {
+    "date": "2026-11-10",
+    "type": "policy",
+    "actor": "Canada",
+    "target_type": null,
+    "description": "Canada reimposes sanctions on 11 Iranian entities linked to nuclear and ballistic missile programs at G7 Foreign Ministers' Meeting in Paris.",
+    "source": "Canada.ca / CBC News (Nov 10)"
+  },
+  {
+    "date": "2026-11-12",
+    "type": "policy",
+    "actor": "UN Security Council",
+    "target_type": null,
+    "description": "UNSC Resolution 2837 adopted, renewing Houthi-linked sanctions for one year; China votes in favour.",
+    "source": "House of Saud (Nov 14)"
+  },
+  {
+    "date": "2026-11-15",
+    "type": "iran_strike",
+    "actor": "Iran",
+    "target_type": "military base",
+    "description": "Iran launches drone strike on US military base in Bahrain (Isa Air Base); Bahrain air defenses intercept attacks.",
+    "source": "CNBC (Nov 15), The Hill (Nov 15), UPI (Nov 15)"
+  },
+  {
+    "date": "2026-11-16",
+    "type": "statement",
+    "actor": "UK",
+    "target_type": null,
+    "description": "PM Burnham warns Iran against IRGC-sponsored attacks on journalists and military bases at Lord Mayor's Banquet; calls for end to Iran war and reopening of Strait of Hormuz.",
+    "source": "Iran International (Nov 16), Gulf News (Nov 17)"
+  },
+  {
+    "date": "2026-11-16",
+    "type": "policy",
+    "actor": "EU",
+    "target_type": null,
+    "description": "EU High Representative Kallas announces preparation of further sanctions against Iran over IRGC-linked cyberattacks on European supermarkets at EU Foreign Affairs Council.",
+    "source": "WANA (Nov 16), Copenhagen Post (Nov 17)"
+  },
+  {
+    "date": "2026-11-17",
+    "type": "us_israel_strike",
+    "actor": "USA",
+    "target_type": "military base",
+    "description": "US fighter jets strike IRGC missile launch site on Qeshm Island in 'self-defense' after Iran attacked US base in Bahrain.",
+    "source": "Air & Space Forces Magazine (Nov 17), CNN (Nov 17), Bloomberg (Nov 17)"
+  },
+  {
+    "date": "2026-11-17",
+    "type": "iran_strike",
+    "actor": "Iran",
+    "target_type": "military base",
+    "description": "Iran widens Gulf attacks, targeting a Kuwaiti air base hosting US forces; Bahrain and Kuwait report interceptions.",
+    "source": "CNN (Nov 17), Al Jazeera (Nov 18)"
+  },
+  {
+    "date": "2026-11-17",
+    "type": "iran_strike",
+    "actor": "Iran",
+    "target_type": "naval",
+    "description": "Vessel struck by unknown projectile in Strait of Hormuz near Khasab, Oman, causing fire; attacks on commercial shipping at highest level since war began (~22 in November).",
+    "source": "CNN (Nov 22), UKMTO data via CNN"
+  },
+  {
+    "date": "2026-11-18",
+    "type": "iran_strike",
+    "actor": "Iran",
+    "target_type": "military base",
+    "description": "Iran targets US military base in Bahrain in second drone attack in 3 days.",
+    "source": "Military.com (Nov 18)"
+  },
+  {
+    "date": "2026-11-18",
+    "type": "statement",
+    "actor": "USA",
+    "target_type": null,
+    "description": "Trump accuses Iran of exploring chemical and biological weapons in Fox News interview from Shenzhen, China; says US has 'shut them out with the nuclear.'",
+    "source": "CBS News (Nov 19-20), Bloomberg (Nov 19), Breitbart (Nov 18)"
+  },
+  {
+    "date": "2026-11-19",
+    "type": "statement",
+    "actor": "Israel",
+    "target_type": null,
+    "description": "Netanyahu tells aides a new military operation against Iran is 'unavoidable'; pushes Trump for a 4-to-7-day US-Israeli strike campaign.",
+    "source": "Channel 13 / Times of Israel (Nov 19), Haaretz (Nov 19)"
+  },
+  {
+    "date": "2026-11-21",
+    "type": "iran_strike",
+    "actor": "Iran",
+    "target_type": "other",
+    "description": "Bahrain reports industrial facility hit by Iranian projectiles; Saudi Arabia intercepts Houthi drone over Riyadh and ballistic missile over western region.",
+    "source": "Al Jazeera (Nov 21), CNBC (Nov 22), Critical Threats (Nov 22)"
+  },
+  {
+    "date": "2026-11-21",
+    "type": "diplomatic",
+    "actor": "Saudi Arabia",
+    "target_type": null,
+    "description": "Saudi special representative Manal Rezwan calls for mutual security guarantees with Iran at meeting in Naples, Italy.",
+    "source": "8am.media (Nov 21)"
+  },
+  {
+    "date": "2026-11-21",
+    "type": "diplomatic",
+    "actor": "Iran",
+    "target_type": null,
+    "description": "FM Araghchi says Islamabad MoU 'no longer on the table'; seeks 'good, honourable and lasting agreement'; nuclear talks stall over uranium enrichment dispute.",
+    "source": "Al Jazeera (Nov 21), Republic World (Nov 21), CNBC (Nov 22)"
+  },
+  {
+    "date": "2026-11-23",
+    "type": "us_israel_strike",
+    "actor": "USA",
+    "target_type": "naval",
+    "description": "US reportedly strikes Iranian oil tanker near blockade line as Iran prepares 14+ tankers to breach naval blockade; Pentagon does not confirm.",
+    "source": "Gulf News (Nov 23)"
+  },
+  {
+    "date": "2026-11-23",
+    "type": "statement",
+    "actor": "USA",
+    "target_type": null,
+    "description": "Trump says he is 'inclined to strike Iran after New Year' if no deal reached; threatens to sink Iranian vessels attempting to breach blockade.",
+    "source": "The Hill (Nov 23), Fox News (Nov 23), Gulf News (Nov 23)"
   }
 ]

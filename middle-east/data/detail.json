@@ -734,5 +734,39 @@
         "Rising energy prices and economic impact of war on Canadian households; debate over reopening embassy in Iran"
       ]
     }
+  },
+  "2026-11": {
+    "uk": {
+      "tone": "EN",
+      "topics": [
+        "PM Burnham calls for end to Iran war, backs deal to reopen Strait of Hormuz at Lord Mayor's Banquet; sees US midterm results as opportunity for de-escalation",
+        "Morning Star dossier alleges UK illegally assisted US strikes via UK airbases; Parliament debates Iranian political executions and IRGC threat plots against RAF Fairford",
+        "Strait of Hormuz attacks at highest level since war began drive UK energy price concerns; Iran-linked IRGC operatives convicted at Woolwich Crown Court"
+      ]
+    },
+    "usa": {
+      "tone": "E",
+      "topics": [
+        "US midterm elections dominated by Iran war backlash; Republicans suffer losses widely attributed to the conflict; Trump meets NSC on Nov 5, says decision on resuming strikes coming 'soon'",
+        "US strikes IRGC missile site on Qeshm Island (Nov 17) in self-defense after Iran attacks US base in Bahrain; Trump threatens fresh strikes after New Year if no deal, warns of Iranian chemical/biological weapons pursuit",
+        "Nuclear talks stall over uranium enrichment dispute; Iran prepares 14+ oil tankers to breach US naval blockade; US reportedly strikes Iranian tanker near blockade line (Nov 23)"
+      ]
+    },
+    "au": {
+      "tone": "ND",
+      "topics": [
+        "Albanese calls Iran war a factor in 'very significant' US midterm results; urges Washington to de-escalate at CHOGM and ASEAN Manila summit",
+        "Albanese meets Trump at Quad sideline (ASEAN Manila, Nov 17) to push for end to Iran and Ukraine wars; treads tightrope between US alliance and de-escalation calls",
+        "ABC/SBS coverage of Strait of Hormuz attacks hitting highest levels; human interest stories on war's environmental impact on the strait"
+      ]
+    },
+    "ca": {
+      "tone": "N",
+      "topics": [
+        "Canada reimposes sanctions on 11 Iranian entities at G7 Foreign Ministers' Meeting in Paris (Nov 10); Minister Anand announces 25th round of Iran sanctions",
+        "CBC and CTV report on nuclear non-proliferation sanctions aligned with G7 partners; Canada's position that Iran must never obtain a nuclear weapon reaffirmed",
+        "Coverage of US-Iran nuclear talks stalling and Strait of Hormuz blockade tensions; broader debate on Canada's role in the Iran war under PM Carney"
+      ]
+    }
   }
 }

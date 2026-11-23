@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-16",
+  "last_updated": "2026-11-23",
   "coverage_start": "2025-01",
-  "coverage_end": "2026-10",
-  "volume_rows": 22,
-  "events_rows": 114,
-  "posture_rows": 107,
+  "coverage_end": "2026-11",
+  "volume_rows": 23,
+  "events_rows": 135,
+  "posture_rows": 115,
   "note": "Volumes are search-signal approximations. 2026 events verified against primary wire sources."
 }

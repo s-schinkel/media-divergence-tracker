@@ -766,5 +766,61 @@
     "posture": "Cautious",
     "summary": "Condemned Houthi Riyadh airport attack as a 'horrific terrorist act'; backed European Parliament resolution to list Houthis as terror group on Oct 22. Noted one-fifth of EU trade passes through Red Sea. Called for deeper negotiations on Iran's nuclear program while maintaining EU will not join the war.",
     "source": "The National (UAE) 2026-10-22; Euronews 2026-10-22; Yemen Monitor 2026-10-11"
+  },
+  {
+    "month": "2026-11",
+    "leader": "trump",
+    "posture": "Hawkish",
+    "summary": "Met NSC on Nov 5 and said Iran war decision coming 'soon' post-midterms. Struck IRGC site on Qeshm Island Nov 17. Accused Iran of pursuing chemical/biological weapons (Nov 18 Fox News). Signaled no major strikes before New Year but threatened to resume all-out war in 2027 if no deal. Threatened to sink Iranian tankers breaching blockade.",
+    "source": "Axios (Nov 5), Breitbart/CNN (Nov 19), The Hill (Nov 23), Gulf News (Nov 23)"
+  },
+  {
+    "month": "2026-11",
+    "leader": "starmer",
+    "posture": "Engaged",
+    "summary": "[Note: UK PM is now Andy Burnham since July 2026, not Starmer.] Burnham called for end to Iran war at Lord Mayor's Banquet (Nov 16), backed deal to reopen Strait of Hormuz, warned Iran against IRGC attacks on UK targets. Saw US midterms as opportunity for de-escalation. Linked Iran conflict to UK cost-of-living crisis.",
+    "source": "Iran International (Nov 16), Gulf News (Nov 17), Anadolu Agency (Nov 4)"
+  },
+  {
+    "month": "2026-11",
+    "leader": "netanyahu",
+    "posture": "Hostile",
+    "summary": "Told aides a new Iran operation is 'unavoidable' (reported Nov 19). Pressed Trump for a 4-to-7-day joint US-Israeli strike campaign. Sent Mossad chief to Washington with intelligence on alleged Iranian chemical weapons. Washington Post reported rivals warn he is pushing war to stay in power.",
+    "source": "Times of Israel / Channel 13 (Nov 19), Washington Post (Nov 17), Haaretz (Nov 19, 23), The Cradle (Nov 19)"
+  },
+  {
+    "month": "2026-11",
+    "leader": "iran",
+    "posture": "Cautious",
+    "summary": "Mojtaba Khamenei declared midterm results will not alter Iran's stance, calling the US the 'Great Satan.' However, authorized Pezeshkian's government to negotiate (Nov 2). Pezeshkian and FM Araghchi pursued diplomacy, saying Iran seeks a 'good, honourable and lasting agreement' and is open to discussing 60% enriched uranium stockpile — but Khamenei's rhetoric remained defiant. Divergence: Pezeshkian pragmatic on talks; Khamenei hardline on resistance.",
+    "source": "IranWire (Nov 2), Tribune India / Times of Israel (Nov 4), Al Jazeera (Nov 5, 21), CNBC (Nov 22)"
+  },
+  {
+    "month": "2026-11",
+    "leader": "ca_pm",
+    "posture": "Cautious",
+    "summary": "PM Carney's government reimposed sanctions on 11 Iranian nuclear entities at the G7 Paris meeting (Nov 10). Canada's position described as 'unequivocal' that Iran must never obtain a nuclear weapon. No direct military involvement but aligned firmly with G7 pressure campaign.",
+    "source": "Canada.ca / CBC News (Nov 10), CTV News (Nov 10)"
+  },
+  {
+    "month": "2026-11",
+    "leader": "albanese",
+    "posture": "Engaged",
+    "summary": "Called Iran war a factor in US midterm Republican losses. Urged Trump to de-escalate at CHOGM (Nov 4-7) and at ASEAN/Quad meeting in Manila (Nov 17). Vowed to push Trump to end global conflicts while maintaining alliance. Linked Middle East war to Australia's cost-of-living crisis.",
+    "source": "ABC News AU (Nov 7), Crikey (Nov 17), The New Daily (Nov 17)"
+  },
+  {
+    "month": "2026-11",
+    "leader": "mbs",
+    "posture": "Cautious",
+    "summary": "Sent written message to Xi Jinping via NSA Al-Aiban (Nov 2) as China hosted Saudi and Iranian envoys. Chaired cabinet on war and maritime security (Nov 17). Saudi special representative called for mutual security guarantees with Iran at Naples meeting (Nov 21). Appointed coalition commander via royal decree (Nov 16).",
+    "source": "House of Saud (Nov 14, 18), 8am.media (Nov 21), CNBC (Nov 22)"
+  },
+  {
+    "month": "2026-11",
+    "leader": "kallas",
+    "posture": "Cautious",
+    "summary": "Announced EU preparing further sanctions against Iran after IRGC-linked cyberattacks on European supermarket refrigeration systems. Stated 'if there are attributions, our response must be firm' at EU Foreign Affairs Council (Nov 16).",
+    "source": "WANA (Nov 16), Democrata/Copenhagen Post (Nov 17)"
   }
 ]
